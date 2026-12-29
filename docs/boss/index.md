@@ -26,6 +26,8 @@ Cinq boss gardent les six [Dofus](/dofus). Le dernier coup rapporte aussi **500 
 
 Chaque vague est annoncée **2 minutes avant** son arrivée. Pour chaque boss, le chat donne le centre d'une **zone de 150 blocs autour**. Il est quelque part dedans, pas forcément au milieu.
 
+Les boss apparaissent à **500 blocs du 0** au maximum. Tant qu'ils ne sont pas là, leur nom est en **gris** à droite de l'écran, avec le temps restant.
+
 - La distance et une flèche vers chaque zone sont affichées à droite de l'écran.
 - Sur place, écoute-le et cherche sa colonne de particules.
 - S'il est encore en vie 5 minutes après son apparition, la zone passe à **75 blocs**.

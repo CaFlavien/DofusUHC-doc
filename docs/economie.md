@@ -22,7 +22,7 @@ Un minerai miné avec Toucher de soie et un monstre de spawner ne rapportent rie
 
 ## Les marchands
 
-**4 marchands** arrivent sur la map à l'activation du PvP, à **20 minutes**. Leurs coordonnées sont données dans le chat et avec `/kamas`, et une flèche indique le plus proche à droite de l'écran.
+**4 marchands** arrivent sur la map à l'activation du PvP, à **20 minutes**, à **500 blocs du 0** au maximum. Leurs coordonnées sont données dans le chat et avec `/kamas`, et une flèche indique le plus proche à droite de l'écran.
 
 Ils ne peuvent être ni blessés ni déplacés. Si la bordure les rattrape, ils changent de place et le nouvel endroit est annoncé.
 

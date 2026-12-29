@@ -30,6 +30,7 @@ Pour le mode Dofus, va dans **Scénarios** et fais un **clic droit** sur « Mond
 | Première vague | 35 min | 1 à 180 |
 | Temps entre deux vagues | 20 min | 1 à 60 |
 | Chaos d'Ogrest | 80 min | 1 à 240 |
+| Distance max. du 0 (boss et marchands) | 500 blocs | 50 à 1000 |
 | Vie des boss | 100 % | 25 à 400 % |
 | Dofus pour le Rituel | 4 | 2 à 6 |
 | Durée du Rituel | 5 min | 1 à 15 |

@@ -19,7 +19,7 @@ description: Sram, classe du Monde des Douze. Invisibilité et malus expliqués.
 :::
 
 ::: info Sort : Invisibilité
-Tu es **invisible 10 secondes**, armure et objet en main compris. Ton premier coup en mêlée y met fin et empoisonne la cible 3 secondes.
+Tu es **invisible 10 secondes**, armure, objet en main et pseudo compris. Tes alliés voient toujours ton pseudo. Ton premier coup en mêlée y met fin et empoisonne la cible 3 secondes.
 :::
 
 ::: danger Malus

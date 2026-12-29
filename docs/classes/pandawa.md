@@ -19,11 +19,11 @@ Les mains vides, **clic droit** sur un joueur pour le porter, puis **clic gauche
 :::
 
 ::: info Sort : Gueule de bois
--20 % de dégâts reçus pendant 20 secondes, puis nausée pendant 10 secondes.
+-20 % de dégâts reçus pendant 20 secondes, puis nausée pendant 13 secondes.
 :::
 
 ::: danger Malus
-Ta vision se trouble 10 secondes après une pomme d'or.
+Ta vision se trouble 7 secondes après une pomme d'or.
 :::
 
 ## Bon à savoir

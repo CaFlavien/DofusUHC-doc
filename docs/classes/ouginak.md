@@ -19,7 +19,7 @@ Après **20 coups** sur des joueurs, tu entres en rage : +15 % de dégâts en m�
 :::
 
 ::: info Sort : Traque
-Tu vois à travers les murs l'ennemi le plus proche, à 100 blocs maximum, pendant 15 secondes.
+Une **flèche** au-dessus de ta barre d'objets te guide vers l'ennemi le plus proche, à 100 blocs maximum, pendant 15 secondes. Elle donne aussi sa distance, et s'il est plus haut ou plus bas. Son pseudo s'affiche dans sa direction, même derrière un mur.
 :::
 
 ::: danger Malus

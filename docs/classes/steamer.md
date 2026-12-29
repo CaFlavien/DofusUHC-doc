@@ -15,7 +15,7 @@ description: Steamer, classe du Monde des Douze. Tourelle et malus expliqués.
 </div>
 
 ::: tip Passif
-Accroupi dans l'eau, tu es propulsé là où tu regardes. Tu respires 3 fois plus longtemps sous l'eau.
+Accroupi dans l'eau, tu es propulsé là où tu regardes, un peu moins vite qu'en courant. Tu respires 3 fois plus longtemps sous l'eau.
 :::
 
 ::: info Sort : Tourelle
