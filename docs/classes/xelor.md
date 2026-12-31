@@ -15,7 +15,7 @@ description: Xélor, classe du Monde des Douze. Retour temporel et malus expliqu
 </div>
 
 ::: tip Passif
-Tu commences avec **l'Aiguille** : une épée en or incassable qui tape comme une épée en fer. Tu peux l'enchanter.
+Tu commences avec **l'Aiguille** : une épée en or incassable qui tape comme une épée en diamant. Tu peux l'enchanter.
 :::
 
 ::: info Sort : Retour temporel

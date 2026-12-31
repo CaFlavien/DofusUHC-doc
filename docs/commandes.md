@@ -35,3 +35,9 @@ Celles de l'host sont dans le [guide de l'host](/host#commandes).
 | Commande | Effet |
 |---|---|
 | `/dofus pack` | Proposer à nouveau le [pack de textures](/pack-de-textures) |
+
+## Vocal
+
+| Commande | Effet |
+|---|---|
+| `/mumble`, `/mb` ou `/vocal` | Ton lien pour rejoindre le [vocal Mumble](/vocal), si l'host l'a activé |

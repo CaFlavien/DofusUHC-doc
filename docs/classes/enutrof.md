@@ -15,7 +15,7 @@ description: Enutrof, classe du Monde des Douze. Sac animé et malus expliqués.
 </div>
 
 ::: tip Passif
-Tu commences avec une **pelle incassable** qui tape comme une épée en fer, et tu gagnes **+25 % de kamas**.
+Tu commences avec une **pelle incassable** qui tape comme une épée en diamant, et tu gagnes **+25 % de kamas**.
 :::
 
 ::: info Sort : Sac animé

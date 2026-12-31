@@ -18,7 +18,7 @@ export default defineConfig({
     logo: '/img/dofus/emeraude.png',
     nav: [
       { text: 'Accueil', link: '/' },
-      { text: 'Le mode', link: '/presentation', activeMatch: '^/(presentation|rejoindre|pack|deroulement|regles|mecaniques|commandes)' },
+      { text: 'Le mode', link: '/presentation', activeMatch: '^/(presentation|rejoindre|pack|vocal|deroulement|regles|mecaniques|commandes)' },
       { text: 'Classes', link: '/classes/', activeMatch: '^/classes/' },
       { text: 'Dofus et boss', link: '/dofus', activeMatch: '^/(dofus|rituel|boss|monstres)' },
       { text: "Guide de l'host", link: '/host' }
@@ -30,6 +30,7 @@ export default defineConfig({
           { text: emoji('🐾', 'Présentation'), link: '/presentation' },
           { text: emoji('🚪', 'Rejoindre une partie'), link: '/rejoindre' },
           { text: emoji('🎨', 'Pack de textures'), link: '/pack-de-textures' },
+          { text: emoji('🎙️', 'Vocal Mumble'), link: '/vocal' },
           { text: emoji('⏳', "Déroulement d'une partie"), link: '/deroulement' },
           { text: emoji('📜', 'Règles et limites'), link: '/regles' },
           { text: emoji('⚔️', 'Mécaniques de combat'), link: '/mecaniques' },

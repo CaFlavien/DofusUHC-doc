@@ -15,7 +15,7 @@ description: Forgelance, classe du Monde des Douze. Lancer de lance et malus exp
 </div>
 
 ::: tip Passif
-Tu commences avec **la Lance**, incassable, qui tape comme une épée en fer. Lance en main : -8 % de dégâts reçus. Lance plantée : Vitesse.
+Tu commences avec **la Lance**, incassable, qui tape comme une épée en diamant. Lance en main : -8 % de dégâts reçus. Lance plantée : Vitesse.
 :::
 
 ::: info Sort : Lancer de lance

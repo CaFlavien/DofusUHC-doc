@@ -10,8 +10,9 @@ Pour ceux qui organisent la partie : les opérateurs du serveur et leurs co-host
 
 1. **Vérifie la map.** La boussole de ta barre d'objets te téléporte dessus. Si elle ne te plaît pas, la TNT en génère une autre.
 2. **Règle la partie** avec le répéteur, ou `/uhc config`.
-3. **Demande à chacun s'il a le pack.** Tous doivent voir les icônes en 3D. Sinon : `/dofus pack`.
-4. **Attends que les équipes soient faites**, puis `/uhc start`.
+3. **Choisis si vous utilisez Mumble**, dans le menu des scénarios. Voir [Le vocal Mumble](#le-vocal-mumble).
+4. **Demande à chacun s'il a le pack.** Tous doivent voir les icônes en 3D. Sinon : `/dofus pack`.
+5. **Attends que les équipes soient faites**, puis `/uhc start`.
 
 ::: tip La map doit être prête
 Une nouvelle map est générée entièrement avant la partie, pour éviter les ralentissements. Une barre de progression indique où elle en est.
@@ -44,6 +45,15 @@ Tu peux aussi désactiver des classes une par une, ou couper les boss, les monst
 Entre 6 et 9 joueurs, baisse la vie des boss à 50 ou 75 % et réduis la taille de la map : les guildes se croiseront plus.
 :::
 
+## Le vocal Mumble
+
+Dans `/uhc config`, menu **Scénarios**, clique sur **Vocal Mumble** pour l'activer ou non. Ce choix est gardé dans tes configurations sauvegardées.
+
+- **Activé** : chacun reçoit son lien, les salons changent tout seuls et l'état du vocal s'affiche dans le TAB. Les joueurs trouveront l'aide sur la page [Vocal Mumble](/vocal).
+- **Désactivé** : rien n'est demandé aux joueurs, par exemple si vous parlez sur Discord.
+
+Avant de lancer, `/mumble liste` montre à qui il manque quelque chose.
+
 ## Commandes
 
 ### Gérer la partie
@@ -73,6 +83,14 @@ Entre 6 et 9 joueurs, baisse la vie des boss à 50 ou 75 % et réduis la taille 
 | `/uhc config list` | Voir les configurations sauvegardées |
 | `/uhc config delete <nom>` | En supprimer une |
 | `/uhc reset` | Revenir aux réglages par défaut |
+
+### Vocal Mumble
+
+| Commande | Effet |
+|---|---|
+| `/mumble liste` | Qui est lié, pas lié ou absent |
+| `/mumble qui <lettres>` | Quel joueur se cache derrière un nom, avec ses premières lettres |
+| `/mumble mute` | Couper ou non les joueurs pas liés |
 
 ### Monde des Douze
 

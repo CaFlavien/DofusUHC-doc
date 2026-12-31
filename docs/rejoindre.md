@@ -20,6 +20,10 @@ En 1.7, 1.9 ou plus récent, tu ne pourras pas te connecter.
 2. Entre l'adresse et mets **Packs de textures du serveur** sur **Activé**.
 3. Connecte-toi et accepte le [pack de textures](/pack-de-textures) s'il est proposé.
 
+::: tip Et le vocal ?
+Si l'host utilise Mumble, un lien s'affiche dans le chat à ton arrivée. Prépare-le avant la partie : [Vocal Mumble](/vocal).
+:::
+
 ## Choisir son équipe
 
 Tu arrives dans le lobby avec une **bannière** dans ta barre d'objets. Clic droit pour ouvrir le menu des équipes, puis clique sur une couleur.

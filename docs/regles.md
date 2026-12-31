@@ -36,7 +36,7 @@ En jeu, `/scenarios` affiche les scénarios et les limites de la partie en cours
 |---|---|
 | **CutClean** | Le fer et l'or sont déjà fondus, la viande est déjà cuite |
 | **HasteyBoys** | Les outils fabriqués ont Efficacité III et Solidité III |
-| **Timber** | Casser une bûche abat tout l'arbre |
+| **Timber** | Casser une bûche abat tout l'arbre, **jusqu'au PvP** |
 | **Rodless** | Les cannes à pêche sont interdites |
 
 ## La map
