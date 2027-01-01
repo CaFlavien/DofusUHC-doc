@@ -15,7 +15,7 @@ description: Féca, classe du Monde des Douze. Rempart et malus expliqués.
 </div>
 
 ::: tip Passif
--8 % de dégâts reçus, en permanence.
+-15 % de dégâts reçus, en permanence.
 :::
 
 ::: info Sort : Rempart
@@ -23,18 +23,11 @@ Donne **2 cœurs d'absorption** pendant 30 secondes, à toi et aux 2 alliés les
 :::
 
 ::: danger Malus
-Tu es ralenti (Lenteur II) pendant 3 secondes après le sort.
+Tu es ralenti (Lenteur II) pendant 3 secondes **à la fin du Rempart**, 30 secondes après l'avoir lancé.
 :::
 
 ## Bon à savoir
 
 - Les cœurs s'ajoutent à ceux d'une pomme d'or.
-
-## Bien le jouer
-
-- Lance Rempart avant le premier coup, pas au milieu du combat : la lenteur te rend facile à toucher.
-- Reste près de tes deux alliés pour ne pas gaspiller de cœurs.
-
-## Contre lui
-
-- Frappe-le pendant ses 3 secondes de lenteur, ou recule 30 secondes le temps que le bouclier disparaisse.
+- Le temps restant du Rempart est affiché au-dessus de ta barre d'objets.
+- La lenteur arrive au bout des 30 secondes, même si tes cœurs d'absorption ont déjà été détruits.

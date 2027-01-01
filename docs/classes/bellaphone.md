@@ -30,7 +30,7 @@ Tout le monde voit ton aura, et sa couleur montre ta lignée.
 
 | Lignée | Aura | Alliés, avec le Dofus | Seul, avec le Dofus |
 |---|---|---|---|
-| <img class="mini" src="/img/dofus/emeraude.png" alt=""> **Émeraude** | -4 % de dégâts reçus | +1 cœur | +3 cœurs |
+| <img class="mini" src="/img/dofus/emeraude.png" alt=""> **Émeraude** | -8 % de dégâts reçus | +1 cœur | +3 cœurs |
 | <img class="mini" src="/img/dofus/pourpre.png" alt=""> **Pourpre** | +3 % de dégâts en mêlée | +4 % de plus | +12 % de plus |
 | <img class="mini" src="/img/dofus/turquoise.png" alt=""> **Turquoise** | Rend un demi-cœur toutes les 60 s | 5 % de coup critique | 15 % de coup critique |
 | <img class="mini" src="/img/dofus/ocre.png" alt=""> **Ocre** | Recharge des sorts : -5 % | -12 % de plus | -37 % de plus |
@@ -44,12 +44,3 @@ La colonne « Seul » compte l'effet normal du Dofus en plus du bonus de lignée
 - Tu as 60 secondes pour choisir ta lignée. Après, elle est tirée au sort. Le choix est définitif.
 - « Alliés » : ce que gagnent tes alliés dans l'aura quand tu portes le Dofus. « Seul » : ce que tu gagnes quand tu le portes sans allié dans l'aura.
 - Deux auras de la même lignée ne se cumulent pas.
-
-## Bien le jouer
-
-- Choisis ta lignée selon ta guilde : Pourpre avec des classes de mêlée, Ocre avec des sorts longs à recharger.
-- Préviens ta guilde du Dofus à chercher en priorité.
-
-## Contre lui
-
-- Sa couleur te dit quel Dofus il veut. Prends-le avant lui.

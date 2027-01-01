@@ -30,12 +30,3 @@ Ta vision se trouble 7 secondes après une pomme d'or.
 
 - Tu peux porter un allié comme un ennemi, 10 secondes au maximum.
 - Celui que tu portes descend en s'accroupissant.
-
-## Bien le jouer
-
-- Garde une case vide dans ta barre pour attraper quelqu'un vite.
-- Jette un ennemi dans un ravin, ou un allié par-dessus un trou.
-
-## Contre lui
-
-- Accroupis-toi tout de suite s'il t'attrape. Après ses 20 secondes de résistance, il voit très mal.

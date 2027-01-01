@@ -15,7 +15,7 @@ description: Huppermage, classe du Monde des Douze. Rune et malus expliqués.
 </div>
 
 ::: tip Passif
-L'élément de ta rune change à chaque sort, toujours dans cet ordre : **feu, eau, air, terre**.
+**Tu choisis l'élément de ta rune** : accroupi, un clic avec ton sort passe au suivant (feu, eau, air, terre). Tu ne peux pas lancer deux fois le même de suite.
 :::
 
 ::: info Sort : Rune
@@ -37,15 +37,8 @@ Vise jusqu'à 12 blocs et touche les ennemis à 4 blocs autour. L'effet dépend 
 
 ## Bon à savoir
 
-- La prochaine rune est affichée au-dessus de ta barre d'objets.
+- La rune choisie est affichée au-dessus de ta barre d'objets.
+- Tu peux en changer autant que tu veux, même pendant la recharge.
+- L'élément que tu viens de lancer est sauté. Après un sort, l'élément suivant est choisi d'office.
 - La terre agit sur toi, pas besoin de viser.
 - Seul le feu fait des dégâts, et ils ignorent l'armure.
-
-## Bien le jouer
-
-- Regarde ta prochaine rune avant d'engager : arriver avec la terre ou l'eau change le combat.
-- L'air près d'une falaise peut suffire à tuer.
-
-## Contre lui
-
-- Il doit suivre son ordre : après une rune de terre, il lui faut une minute pour retrouver le feu.

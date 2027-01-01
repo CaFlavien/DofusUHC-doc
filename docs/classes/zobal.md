@@ -30,12 +30,3 @@ Tu ne vois pas les pseudos des autres joueurs.
 
 - Tu commences avec le masque du Guerrier.
 - Pendant le Psychopathe, tu n'as plus les 8 % du Protecteur.
-
-## Bien le jouer
-
-- Protecteur pour explorer et contre les boss, Guerrier pour finir un combat.
-- Mets-toi d'accord avec ta guilde sur un signe : tu ne vois pas qui est qui.
-
-## Contre lui
-
-- Le Psychopathe ne dure que 15 secondes : recule, puis reviens.

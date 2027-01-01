@@ -30,12 +30,3 @@ Ta prochaine flèche repousse fort sa cible et la ralentit (Lenteur II) pendant 
 
 - La flèche reste prête tant que tu n'as pas tiré.
 - Si tu rates, elle est perdue.
-
-## Bien le jouer
-
-- Garde la flèche de recul pour casser une charge ou faire tomber quelqu'un d'une falaise.
-- Le Tournesol Affamé ne bouge pas : c'est ta cible idéale.
-
-## Contre lui
-
-- Colle-le : il tape moins fort au corps à corps. Un Féca ou un Zobal encaisse très bien ses flèches.
